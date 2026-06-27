@@ -167,49 +167,41 @@ export type StationNameDisplay =
 
 export type TrainId = TrainIdDirection1 | TrainIdDirection2;
 
-export type TrainIdDirection1 = TrainIdBatajnicaOvca | TrainIdZemunResnik | TrainIdOvcaResnikLazarevac | TrainIdOvcaZemunLazarevac | TrainIdOvcaZemunMladenovac;
+export type TrainIdDirection1 = TrainIdBatajnicaOvca | TrainIdOvcaResnikLazarevac | TrainIdOvcaZemunLazarevac;
 
-export type TrainIdDirection2 = TrainIdOvcaBatajnica | TrainIdResnikZemun | TrainIdLazarevacResnikOvca | TrainIdLazarevacZemunOvca | TrainIdMladenovacZemunOvca;
+export type TrainIdDirection2 = TrainIdOvcaBatajnica | TrainIdLazarevacResnikOvca | TrainIdLazarevacZemunOvca;
 
 // TODO: types for service frequency for directions
 
 export type TrainIdBatajnicaOvca =
-  7901 | 7101 | 8001 | 8003 | 8005 | 8007 | 8009 |
-  8011 | 8013 | 8015 | 8017 | 8019 | 8021 | 8023 |
-  8025 | 8027 | 8029 | 8031 | 8033 | 8035 | 8037 |
-  8039 | 8041 | 8043 | 8045;
+  8001 | 8003 | 8005 | 8007 | 8009 | 8011 | 8013 | 
+  8015 | 8017 | 8019 | 8021 | 8023 | 8025 | 8027 | 
+  8029 | 8031 | 8033 | 8035 | 8037 | 8039 | 8041 | 
+  8043 | 8045;
 
 export type TrainIdOvcaBatajnica =
   8000 | 8002 | 8004 | 8006 | 8008 | 8010 | 8012 |
-  8014 | 8016 | 8310 | 8018 | 8020 | 8022 | 8024 |
-  8026 | 8028 | 8030 | 8032 | 8034 | 8036 | 8038 |
-  8040 | 8042 | 8202 | 8044 | 8046 | 8048 | 7116 |
-  8050 | 8340;
-
-export type TrainIdZemunResnik = 7901 | 7101 | 8205 | 8207 | 8209;
-
-export type TrainIdResnikZemun = 8307 | 8311 | 8202 | 7116;
+  8014 | 8016 | 8018 | 8020 | 8022 | 8024 | 8026 | 
+  8028 | 8030 | 8032 | 8034 | 8036 | 8038 | 8040 | 
+  8042 | 8044 | 8046 | 8048 | 8050 | 8340;
 
 export type TrainIdLazarevacResnikOvca =
-  8301 | 7102 | 7902 | 8303 | 7104 | 8305 | 8307 |
-  8309 | 8311 | 8315 | 8317 | 8319 | 8321 | 8323 |
-  8325 | 8327 | 8329 | 8331 | 8333 | 7112 | 8335 |
-  8202 | 7904 | 8337 | 7116 | 8339;
+  7100 | 7102 | 7104 | 7106 | 7108 | 7112 | 7114 | 
+  7116 | 7904 | 8301 | 8303 | 8305 | 8307 | 8308 | 
+  8309 | 8311 | 8313 | 8317 | 8319 | 8321 | 8323 | 
+  8325 | 8327 | 8329 | 8331 | 8333 | 8335 | 8337 | 
+  8339;
 
 export type TrainIdOvcaResnikLazarevac =
-  7901 | 7101 | 7103 | 8300 | 8302 | 8304 | 8306 |
-  8308 | 8310 | 8205 | 8312 | 8207 | 8314 | 8316 |
-  8318 | 8320 | 8322 | 7111 | 8209 | 7903 | 8324 |
-  8326 | 8328 | 7115 | 8332 | 8334 | 8336 | 8338 |
+  7101 | 7103 | 7105 | 7107 | 7111 | 7113 | 7115 | 
+  7903 | 8205 | 8207 | 8209 | 8300 | 8302 | 8304 | 
+  8308 | 8312 | 8314 | 8316 | 8318 | 8320 | 8322 | 
+  8324 | 8326 | 8328 | 8332 | 8334 | 8336 | 8338 | 
   8340;
 
 export type TrainIdOvcaZemunLazarevac = 7101 | 7103 | 7111 | 7115;
 
 export type TrainIdLazarevacZemunOvca = 7102 | 7104 | 7112 | 7116;
-
-export type TrainIdOvcaZemunMladenovac = 7901 | 7903;
-
-export type TrainIdMladenovacZemunOvca = 7902 | 7904;
 
 export type Year = "2026";
 
