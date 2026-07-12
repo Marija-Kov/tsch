@@ -38,6 +38,13 @@ export type DepartureOutput = {
   departureTime: TimeOutput;
   arrivalTime: TimeOutput;
   trainId: TrainId;
+  transfer: {
+    station: StationName
+    arrivalTime: TimeOutput
+    departureTime: TimeOutput
+    waitTime: string | undefined
+    trainId: TrainId
+  } | null
 };
 
 export type StationDetails = {
