@@ -184,13 +184,13 @@ export type TrainIdBatajnicaOvca =
   8001 | 8003 | 8005 | 8007 | 8009 | 8011 | 8013 | 
   8015 | 8017 | 8019 | 8021 | 8023 | 8025 | 8027 | 
   8029 | 8031 | 8033 | 8035 | 8037 | 8039 | 8041 | 
-  8043 | 8045;
+  8043 | 8045 | 8047 | 8049 | 8051 ;
 
 export type TrainIdOvcaBatajnica =
   8000 | 8002 | 8004 | 8006 | 8008 | 8010 | 8012 |
   8014 | 8016 | 8018 | 8020 | 8022 | 8024 | 8026 | 
-  8028 | 8030 | 8032 | 8034 | 8036 | 8038 | 8040 | 
-  8042 | 8044 | 8046 | 8048 | 8050 | 8340;
+  8028 | 8030 | 8032 | 8034 | 8036 | 8040 | 8042 | 
+  8044 | 8046 | 8048 | 8050 | 8340;
 
 export type TrainIdLazarevacResnikOvca =
   7100 | 7102 | 7104 | 7106 | 7108 | 7112 | 7114 | 
@@ -210,7 +210,7 @@ export type TrainIdOvcaZemunLazarevac = 7101 | 7103 | 7111 | 7115;
 
 export type TrainIdLazarevacZemunOvca = 7102 | 7104 | 7112 | 7116;
 
-export type Year = "2026";
+export type Year = "2027";
 
 export type Month =
   | "01"
